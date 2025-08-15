@@ -26,7 +26,7 @@ Bucket name: cloudlaunch-site-bucket-kennyib. As part of the configuration to me
 **Bonus- CloudFront Integration** 
 Using the management console, search and navigate to CloudFront and create distribution, follow the required prompts and include the cloudlaunch-site-bucket-kennyib endpoint as the origin, utilize recommended caching and viewer protocol policy to redirect HTTP to HTTPS and copy the domain url to confirm availability.
   - [**View Website**](<http://cloudlaunch-site-bucket-kennyib.s3-website-us-east-1.amazonaws.com>)  
-  - CloudFront distribution for HTTPS: [**CloudFront Link**](<d3tazhsh21kvjp.cloudfront.net>)
+  - CloudFront domain url: d3tazhsh21kvjp.cloudfront.net
 
 ### IAM User – `cloudlaunch-user-kennyib`
 Navigate to IAM via the management console and create user, grant management console access, geenrate initial password and check the box to force  password change during login. progress to the next page and direct policy attachment to user afterwhich you can proceed to generate a custom policy with the following permissions.
