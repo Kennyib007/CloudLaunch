@@ -1,0 +1,41 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "ListAllThreeBuckets",
+            "Effect": "Allow",
+            "Action": "s3:ListBucket",
+            "Resource": [
+                "arn:aws:s3:::cloudlaunch-site-bucket-kennyib",
+                "arn:aws:s3:::cloudlaunch-private-bucket-kennyib",
+                "arn:aws:s3:::cloudlaunch-visible-only-bucket-kennyib"
+            ]
+        },
+        {
+            "Sid": "AccessPrivateBucketReadWrite",
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:PutObject"
+            ],
+            "Resource": "arn:aws:s3:::cloudlaunch-private-bucket-kennyib/*"
+        },
+        {
+            "Sid": "AccessSiteBucketReadOnly",
+            "Effect": "Allow",
+            "Action": "s3:GetObject",
+            "Resource": "arn:aws:s3:::cloudlaunch-site-bucket-kennyib/*"
+        },
+        {
+            "Sid": "VPCAccessReadOnly",
+            "Effect": "Allow",
+            "Action": [
+                "ec2:DescribeVpcs",
+                "ec2:DescribeSubnets",
+                "ec2:DescribeRouteTables",
+                "ec2:DescribeSecurityGroups"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
